@@ -311,3 +311,11 @@ MIT License - feel free to use in your projects!
 ---
 
 Built with passion for autonomous AI systems. Happy evolving! 🚀
+
+---
+
+## About AI Anytime
+
+This project is by [AI Anytime](https://aianytime.net). Tutorials are on [YouTube](https://www.youtube.com/@AIAnytime).
+
+Building agents for a company? See [Agentic AI Solutions](https://aianytime.net/business/agentic-ai-solutions), or read [AI guardrails best practices](https://aianytime.net/blog/ai-guardrails-best-practices).
